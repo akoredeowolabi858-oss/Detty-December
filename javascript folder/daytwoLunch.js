@@ -14,5 +14,9 @@ const prompt = require("prompt-sync")();
 	if (divisor == count ){
 	console.log( count );
 	}
+	else{
+	console.log("this is not prime number");
+		
+	}
 	}
 	}
