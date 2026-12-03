@@ -1,7 +1,7 @@
 const prompt = require("prompt-sync")();
 	let num = Number(prompt("enter number : "));
 	
-	if(num%2 != 0 || num %3 != 0 || num %5 != 0 || num %7 != 0 ){
+	if(num%2 != 0 && num %3 != 0 && num %5 != 0 && num %7 != 0 ){
 	for(let count = 2; count <= num; count++){
 	
 	let divisor;
