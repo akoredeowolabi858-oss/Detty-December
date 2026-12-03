@@ -7,7 +7,7 @@ int first = input.nextInt();
 System.out.print("Enter numbers of petals: ");
 int second = input.nextInt();
 
-System.out.print("they are in love" +" "+ Relationship(first,second));
+System.out.print("your relationship status is" +" "+ Relationship(first,second));
 System.out.println();
 }
 
