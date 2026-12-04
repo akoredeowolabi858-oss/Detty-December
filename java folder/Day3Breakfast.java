@@ -2,7 +2,7 @@ import java.util.Arrays;
 
 public class Day3Breakfast{
     public static void main(String[] args){
-        String text = ("i love programming");
+        String text = ("i love  to programming");
 
         System.out.println(Arrays.toString(SpiltString(text)));
     }
@@ -10,7 +10,7 @@ public class Day3Breakfast{
 
     public static String[] SpiltString(String word){
 
-        String[] result = new String[3];
+        String[] result = new String[5];
         result[0] = "";
         int wordIndex = 0;
 
